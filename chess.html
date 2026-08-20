@@ -4,7 +4,6 @@
   <meta charset="UTF-8">
   <title>Javascript Chess Game by Kyle</title>
   <link rel="stylesheet" href="./style.css">
-
 </head>
 <body>
 <!-- partial:index.partial.html -->
@@ -93,7 +92,12 @@
     <div id='turn'>It's Whites Turn!</div>
   </div>
 <!-- partial -->
-  <script  src="./chessscript.js"></script>
+  
+  <!-- 1. jQuery added here to fix the ReferenceError -->
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+  <!-- 2. Your game script loads after jQuery -->
+  <script src="./chessscript.js"></script>
 
 </body>
 </html>
